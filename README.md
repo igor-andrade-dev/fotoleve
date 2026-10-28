@@ -69,3 +69,4 @@ O perfil `production` está configurado para gerar Android App Bundle (`.aab`).
 1. Fazer build de teste e validar seleção/compressão/exportação em Android real.
 2. Integrar AdMob com IDs próprios (banner discreto e/ou rewarded voluntário, sem anúncios após cada toque).
 3. Medir retenção e uso com um grupo pequeno antes de pagar por divulgação.
+# fotoleve
