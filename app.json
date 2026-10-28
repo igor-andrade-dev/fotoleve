@@ -36,7 +36,10 @@
       "expo-sharing"
     ],
     "extra": {
-      "appStage": "mvp-before-admob"
+      "appStage": "mvp-before-admob",
+      "eas": {
+        "projectId": "73dbdd3c-0777-4cf3-aa13-5f44c84d645b"
+      }
     }
   }
 }
