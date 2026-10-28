@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "FotoLeve - Reduzir Fotos",
+    "slug": "fotoleve",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "br.com.fotoleve.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#164E4A"
+      },
+      "permissions": []
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permita o acesso para escolher a foto que deseja reduzir.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F4F7F3"
+        }
+      ],
+      "expo-sharing"
+    ],
+    "extra": {
+      "appStage": "mvp-before-admob"
+    }
+  }
+}
